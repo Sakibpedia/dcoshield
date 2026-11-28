@@ -64,7 +64,5 @@ def main(argv: list[str] | None = None) -> int:
         print(f"\n{len(missing)} of {len(commits)} commit(s) need a sign-off.")
         if missing:
             print("Fix the last commit with: git commit --amend --signoff --no-edit")
-            print(
-                "Fix a range with: git rebase --exec 'git commit --amend --signoff' BASE"
-            )
+            print("Fix a range with: git rebase --exec 'git commit --amend --signoff' BASE")
     return 1 if missing else 0
